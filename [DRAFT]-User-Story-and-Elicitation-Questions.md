@@ -22,7 +22,16 @@ The first person will be the father of mine, Cengiz. Our family lives in Marmari
 * Do you want your friends to make a comment on your posts?
 * If you are able to see others posts, how do you want to interact with them ?
 
+##Requirements:
 
+* The app should have the ability for users to create an account.
+* The app should have the ability for users to sign in.
+* The app should have the ability for users to manage their profile information.
+* The core functionality of the app should allow users to share and upload their personal memories, such as photos, videos, and text.
+* The app could allow users to tag their memories with location data, and enable location-based sharing and discovery of memories.
+* Users should be able to add comments and reactions to shared memories, providing an interactive and social element to the app.
+* Users should be able to customize their profile and preferences. 
+* Users should be able to personalize their viewing experience of shared memories.
 
 
 
