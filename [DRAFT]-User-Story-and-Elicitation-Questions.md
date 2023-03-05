@@ -2,6 +2,9 @@
 
 # User Story 
 
+#Terminology
+Platform: In the documentation, platform means the application.
+
 ## User Story 1
 The first person will be the father of mine, Cengiz. Our family lives in Marmaris for approximately 15 years. He always talks about the past times of the Marmaris' beauty.  He mentioned that After the wildfires , most of the green parts of the mountains are gone now. He is a part of a crisis coordination unit of the Marmaris. he was worked for days with the team that helped people in forest fires, that met the needs of people trying to put out fire. He gave this as an change in nature example. He continued with constructional changes of the Marmaris. There was a big Tansaş mall at the square of the Marmaris with an autopark and a fast food places. It demolished by the government and replaced it with a place where people can spend time, watch water shows, organize exhibitions and events. Also they changed the Marine structure for the yatch owners, tourists and the local folks. They opened coffee shops, nightclubs, shops. As Marmaris keeps changing, they attracted tourist to come to marmaris and settle there. Economy dynamics were changing, well known colleges opened their franchise in Marmaris such as "İzmir Türk Koleji, Uğur Okulları". 
 
