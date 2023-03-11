@@ -2,7 +2,7 @@
 
 # User Story 
 
-#Terminology
+# Terminology
 Platform: In the documentation, platform means the application.
 
 ## User Story 1
