@@ -48,6 +48,7 @@
 1. The users shall be able to save the new story.
 1. The users shall be able to publish the new story.
 1. The platform shall throw 404 not found generic page if the user encounters with error. 
+1. The platform should throw `password or email is wrong` pop up if the user entered anyone of them wrong.
 
 
 
