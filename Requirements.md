@@ -29,16 +29,22 @@
 1. The users shall be able to log out from profile page.
 1. The users shall be able to see their stories on profile page.
 1. The users shall be able to edit their stories on profile page.
+
+## Homepage Requirements
 1. The users shall be able to see other users' stories on home page.
 1. The users shall be able to choose all stories.
 1. The users shall be able to choose followed story tellers' stories.
 1. The users shall be able to choose liked stories.
+
+## Filter Page Requirements
 1. The users shall be able to filter the stories.
 1. The users shall be able to filter by title.
 1. The users shall be able to filter by author.
 1. The users shall be able to filter by tag.
 1. The users shall be able to filter by location.
 1. The users shall be able to filter by date.
+
+## Story Page Requirements
 1. The home page shall display 4 user stories.
 1. The home page shall allow user choose between pages to see other stories.
 1. The user shall be able to go add story page from homepage after clicking the plus button.
@@ -57,6 +63,8 @@
 1. The users shall be able to add images to the new story.
 1. The users shall be able to save the new story.
 1. The users shall be able to publish the new story.
+
+## Error Handling Requirements
 1. The platform shall throw 404 not found generic page if the user encounters with error. 
 1. The platform should throw `password or email is wrong` pop up if the user entered anyone of them wrong.
 
