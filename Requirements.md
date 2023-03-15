@@ -1,5 +1,12 @@
 # Requirements for MemoryTeller
+
+## System Requirements
 1. Platform shall be available only on web.
+1. Python shall be used for backend.
+1. Django shall be used for frontend.
+1. PostgreSQL shall be used for database.
+
+## User Authentication Requirements
 1. If the user click the sign up button then the platform shall direct user to sign up page.
 1. If the user click the log in button then the platform shall direct the user to log in page.
 1. In the sign-up page user shall enter valid e-mail and password.
@@ -13,6 +20,9 @@
 1. When the user is in the log-in page if the user clicks the forgot password text then the platform shall direct user to create new password page.
 1. If the user enters new password and re-type password correctly then the platform will set new password.
 1. When the new password is set then the platform shall direct user to the log-in page.
+
+## Profile Page Requirements
+
 1. The users shall be able to customize profile photo.
 1. The users shall be able to customize nickname.
 1. The users shall be able to customize biography.
