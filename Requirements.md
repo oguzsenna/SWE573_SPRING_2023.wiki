@@ -30,7 +30,7 @@
 1. The users shall be able to see their stories on profile page.
 1. The users shall be able to edit their stories on profile page.
 
-## Homepage Requirements
+## Home page Requirements
 1. The users shall be able to see other users' stories on home page.
 1. The users shall be able to choose all stories.
 1. The users shall be able to choose followed story tellers' stories.
@@ -43,6 +43,11 @@
 1. The users shall be able to filter by tag.
 1. The users shall be able to filter by location.
 1. The users shall be able to filter by date.
+1. When the users select the "1st Location Only" the platform shall let users to Add first location.
+1. When the users select the "Add Two Locations" the platform shall let users to Add first and Second location.
+1. The users shall be able to filter date by interval.
+1. The users shall be able to filter date by before and after time.
+
 
 ## Story Page Requirements
 1. The home page shall display 4 user stories.
