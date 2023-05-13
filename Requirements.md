@@ -26,9 +26,6 @@
 
 ## Home page Requirements
 1. The users shall be able to see other followed users' stories on home page.
-1. The users shall be able to choose all stories.
-1. The users shall be able to choose followed story tellers' stories.
-1. The users shall be able to choose liked stories.
 1. The home page shall display 5 user stories.
 1. The home page shall allow user choose between pages to see other stories.
 
