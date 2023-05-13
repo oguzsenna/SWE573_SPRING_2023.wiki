@@ -22,7 +22,7 @@ The first person will be the father of mine, Cengiz. Our family lives in Marmari
 * Do you want your friends to make a comment on your posts?
 * If you are able to see others posts, how do you want to interact with them ?
 
-##Requirements:
+## Requirements:
 
 * The app should have the ability for users to create an account.
 * The app should have the ability for users to sign in.
