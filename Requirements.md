@@ -2,33 +2,24 @@
 
 ## System Requirements
 1. Platform shall be available only on web.
-1. Python shall be used for backend.
-1. Django shall be used for frontend.
+1. React shall be used for frontend.
+1. Django shall be used for backend.
 1. PostgreSQL shall be used for database.
 
 ## User Authentication Requirements
-1. If the user click the sign up button then the platform shall direct user to sign up page.
+1. If the user click the register button then the platform shall direct user to sign up page.
 1. If the user click the log in button then the platform shall direct the user to log in page.
-1. In the sign-up page user shall enter valid e-mail and password.
-1. Password shall be minimum 8 characters.
+1. In the register page user shall enter valid e-mail and password.
 1. Password and Re-Type Password shall be the same for validation purposes.
-1. When e-mail and password are valid, then the platform shall direct user to first entry profile page.
+1. When e-mail and password are valid, then the platform shall direct user to home page.
 1. If the user click the log-in button then the platform shall direct user to the log-in page.
 1. When the user enter correct e-mail and password in the log-in page then the platform shall direct user to the homepage.
-1. If the user is in the sign-up page but has an account after clicking the Log in button the platform shall direct user to the log-in page.
-1. If the user is in the log-in page but has no account after clicking the register button the platform shall direct user to the sign-up page.
-1. When the user is in the log-in page if the user clicks the forgot password text then the platform shall direct user to create new password page.
-1. If the user enters new password and re-type password correctly then the platform will set new password.
-1. When the new password is set then the platform shall direct user to the log-in page.
 
 ## Profile Page Requirements
 
 1. The users shall be able to customize profile photo.
-1. The users shall be able to customize nickname.
 1. The users shall be able to customize biography.
-1. The users shall be able to log out from profile page.
 1. The users shall be able to see their stories on profile page.
-1. The users shall be able to edit their stories on profile page.
 
 ## Home page Requirements
 1. The users shall be able to see other users' stories on home page.
