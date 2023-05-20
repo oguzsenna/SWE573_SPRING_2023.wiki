@@ -1,4 +1,4 @@
-# Requirements for MemoryTeller
+# Requirements for The Best Memories
 
 ## System Requirements
 1. Platform shall be available only on web.
