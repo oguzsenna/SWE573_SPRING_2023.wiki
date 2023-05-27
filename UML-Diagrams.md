@@ -1,3 +1,3 @@
 # UML Class diagram for the project
 
-![Screenshot 2023-04-04 at 22 35 42](https://user-images.githubusercontent.com/93736051/229900998-f1eb80c4-9fed-47c0-a263-e27df7c36d1f.png)
+<img width="608" alt="Screenshot 2023-05-27 at 22 03 08" src="https://github.com/oguzsenna/SWE573_SPRING_2023/assets/93736051/e00f3c4d-c1ad-450b-8434-a668ce76c328">
